@@ -21,7 +21,7 @@ dev = [
     "ruff>=0.17.6",
     "isort>=9.0.2",
     "mypy>=2.4.1",
-    "types-paramiko>=5.1.0.20261030",
+    "types-paramiko>=5.1.0.20261125",
     "coverage[toml]>=7.17.5",
 ]
 
