@@ -5,7 +5,7 @@ description = "CLI tool for Zyxel GS1900 switches"
 requires-python = ">=3.14"
 dependencies = [
     "paramiko>=5.1.0",
-    "cryptography>=50.0.2",
+    "cryptography>=51.0.0",
 ]
 
 [project.scripts]
