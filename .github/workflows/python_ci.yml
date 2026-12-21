@@ -91,7 +91,7 @@ jobs:
           severity: 'CRITICAL,HIGH'
 
       - name: Upload Filesystem SARIF to GitHub Security
-        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4
         if: always()
         continue-on-error: true
         with:
@@ -99,7 +99,7 @@ jobs:
           category: 'trivy-filesystem'
 
       - name: Upload Container SARIF to GitHub Security
-        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4
         if: always()
         continue-on-error: true
         with:
